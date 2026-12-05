@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Midterm Test 2 (Lessons 1&ndash;10)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Midterm Test 2 (Lessons 1&ndash;10)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: M2 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>The United Nations Fights for Peace</h2>
+    <p>The history of mankind has been a history of military, social, and economic battles between groups of people. For thousands of years, clans have fought clans, tribes have fought tribes, and nations have fought nations for control of important resources. In the early 20th century, however, Europe was devastated by World War I. This war was so destructive and horrific that heads of state and the general populace alike began to press for peaceful cooperation among the countries of the world.</p>
+    <p>The first attempt at international cooperation was the formation of the League of Nations. The League was established in 1919 under the Treaty of Versailles, which ended World War I. Unfortunately, the League of Nations failed to prevent World War II, another catastrophic war. This <b>debacle</b> encouraged the U.S. and its allies to establish the United Nations. The name &ldquo;United Nations&rdquo; was first used by United States President Franklin D. Roosevelt in January 1942 during the war, when representatives of 26 nations pledged their governments&rsquo; support in the fight against the Axis powers. The UN was created to stabilize international relations, secure rules of warfare, and promote and develop policies for settling crises peacefully.</p>
+    <p>In Moscow on October 30, 1943, the <b>disparate</b> governments of the Soviet Union, the United Kingdom, the United States, and China called for an early establishment of an international organization to maintain peace and security. That goal was reaffirmed at the meeting of the leaders of the United States, the Soviet Union, and the United Kingdom in Tehran on December 1, 1943. The United Nations charter was ratified on October 24, 1945. The organization officially <b>convened</b> on January 24, 1946. Amid the threat of nuclear war, <b>strictures</b> from world leaders, and seemingly endless conflicts caused by those trying to <b>usurp</b> power, peacekeeping has become an overriding concern of the United Nations. Dictators who <b>ensconce</b> themselves in the halls of power and then violate their citizens&rsquo; rights can expect to face censure from the UN. The UN has been instrumental in trying to help the world achieve peace and security.</p>
+    <p>In its relatively brief history, the United Nations has had many decorated leaders. From 1997 to 2006, the UN was led by Secretary-General Kofi Annan. A native of Ghana, Annan was the first diplomat to rise to secretary-general from within the international civil service. He was also the first African elected to the post. During his career, Annan had been <b>indoctrinated</b> in UN policy, performing important assignments in the field and at duty stations throughout the world, beginning with a position in the World Health Organization in 1962. As Secretary-General, Kofi Annan was instrumental in bringing new life to an organization previously <b>relegated</b> largely to ceremonial displays. Annan&rsquo;s first major initiative was his plan for reform, &ldquo;Renewing the United Nations.&rdquo; The plan emphasized improving coherence and coordination in the organization. It was Annan&rsquo;s goal to ensure that the <b>edicts</b> of the United Nations were binding on all members, and that the UN&rsquo;s power to promote peace and economic development was not undermined by the aggression of a single country.</p>
+    <p>Annan was succeeded in 2007 by Ban Ki-moon, the Minister of Foreign Affairs and Trade for the Republic of South Korea. Mr. Ban had worked for the UN in several capacities. He had served as chairman of the Preparatory Commission for the Nuclear Test Ban treaty of 2001&ndash;2002. He also headed the South Korean Republic&rsquo;s Presidency of the General Assembly. In the latter role Mr. Ban was instrumental in leading the official UN condemnation of the 2001 attacks on the World Trade Center in New York City.</p>
+    <p>With the <b>denouement</b> of the Cold War and the rise in terrorism around the world, the UN has been called on to more fully perform its mission to provide a forum for conflict resolution. That said, the United Nations and its family of agencies are still engaged in an <b>eclectic</b> array of work that touches every aspect of people&rsquo;s lives around the world. Primary initiatives of this office include providing adequate health care and nutrition to needy world citizens, protecting human rights, and maintaining the environment.</p>
+    <p>In addressing environmental concerns, Ban Ki-moon presided over the historic 2009 climate change conference in Copenhagen, Denmark. His message for the conference was direct. &ldquo;Now is the time to act,&rdquo; he said. &ldquo;Seldom in history has a choice been so clear. We can move toward a future of sustainable green growth, or we can continue down the road to ruin.&rdquo;</p>
+    <p>The UN remains determined to meet the world&rsquo;s economic, social, and environmental challenges. It will continue to tackle the issues of health and medical research, environmental protection, and human rights. As <b>votaries</b> of peace, then-leader Kofi Annan and the United Nations received the Nobel Peace Prize on December 10, 2001, &ldquo;for their work for a better organized and more peaceful world.&rdquo;</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "M2";
+const LESSON_NUM = 102;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Midterm Test 2";
+const QUESTIONS = [{"q": "As used in the second paragraph, all of the following are SYNONYMS for <b>debacle</b> EXCEPT", "o": ["failure.", "downfall.", "collapse.", "setback."], "a": 3}, {"q": "As used in the third paragraph, <b>disparate</b> refers to what kinds of things?", "o": ["allied", "similar", "different", "warring"], "a": 2}, {"q": "As used in the third paragraph, a SYNONYM for <b>convened</b> is", "o": ["organized.", "gathered.", "dissolved.", "opened."], "a": 1}, {"q": "As used in the third paragraph, <b>strictures</b> is most closely related to", "o": ["requests.", "objections.", "demands.", "criticisms."], "a": 3}, {"q": "As used in this passage, a SYNONYM for <b>usurp</b> is", "o": ["share.", "abdicate.", "seize.", "win."], "a": 2}, {"q": "As used in the fourth paragraph, all of the following are SYNONYMS for <b>indoctrinated</b> EXCEPT", "o": ["instilled.", "taught.", "trained.", "brainwashed."], "a": 3}, {"q": "As used in this passage, <b>ensconce</b> is most closely related to being", "o": ["uncomfortable.", "secure.", "hesitant.", "shy."], "a": 1}, {"q": "<b>Relegated</b>, as used in the fourth paragraph, is most closely related to being", "o": ["demoted.", "assigned.", "promoted.", "concerned."], "a": 0}, {"q": "As used in the sixth paragraph, <b>denouement</b> most nearly means", "o": ["horror.", "triumph.", "end.", "outcome."], "a": 3}, {"q": "As used in the sixth paragraph, <b>eclectic</b> refers to all of the following except", "o": ["assortment.", "variety.", "uniformity.", "range."], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

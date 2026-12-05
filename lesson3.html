@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 3 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 3 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L3 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L3";
+const LESSON_NUM = 3;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The class could feel the vibrant percussions of the drum corps rehearsing downstairs.", "o": ["vibrating", "pounding", "relentless", "distracting"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Ashley was reluctant to admit it, but doing all the required reading for an assignment was an efficacious way to prepare for the test.", "o": ["easy", "speedy", "effective", "entertaining"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The losing team seemed stoic in the face of defeat.", "o": ["reluctant", "devastated", "pathetic", "indifferent"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Army training inculcates soldiers with values of teamwork and discipline.", "o": ["teaches", "rewards", "alienates", "requires"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The painter's stellar representations of light in different seasons and at different times of day impressed even the normally jaded critics.", "o": ["unique", "ordinary", "outlandish", "outstanding"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Gymnasts perform prodigious acts of flexibility and strength.", "o": ["repeated", "ordinary", "skillful", "wondrous"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Ever since he received the telescope for his birthday, Travis has been preoccupied with stellar occurrences.", "o": ["arcane", "earthly", "repeated", "boring"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Keri decorated her room with the vibrant colors that streaked the sky at sunset.", "o": ["mixed", "bright", "dull", "primary"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The efficacy of many prescription drugs depends on the patient's proper usage.", "o": ["value", "content", "failure", "power"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Dani's refusal to think, read, or write will cause her mind to atrophy.", "o": ["develop", "waste", "remember", "succeed"], "a": 0}, {"q": "You are most likely to receive an emolument when you", "o": ["commit a crime.", "find change on the sidewalk.", "finish a week of work.", "need to be vaccinated."], "a": 2}, {"q": "Stanley prepared for the marathon with a daily workout regimen. A regimen is", "o": ["a strategy.", "a philosophy.", "an obsession.", "a routine."], "a": 3}, {"q": "Because of his refusal to bend any rule, Coach Brown was known to be a martinet. He is most likely", "o": ["strict.", "well-loved.", "a performer.", "successful."], "a": 0}, {"q": "While everyone else was hysterical, Lance, always the stoic, seemed", "o": ["jovial.", "unaffected.", "angry.", "spiritual."], "a": 1}, {"q": "If a painting is described as an icon, it is likely to be", "o": ["popular.", "religious.", "controversial.", "disturbing."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

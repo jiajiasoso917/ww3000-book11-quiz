@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 10 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 10 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L10 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L10";
+const LESSON_NUM = 10;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Her sister suggested that flowers might appease Tomiko's anger.", "o": ["pacify", "increase", "defer", "remove"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Raphael is an award-winning equestrian.", "o": ["journalist", "designer", "rider", "fundraiser"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Because of her efforts to catch up, Pia's absences were expunged from the records.", "o": ["erased", "worsened", "average", "changed"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Many people lost their savings in the stock market debacle.", "o": ["struggle", "failure", "controversy", "rumor"], "a": 1}, {"q": "Find a SYNONYM for each bold word. After being caught cheating in the student government election, Loren experienced opprobrium from her teachers and classmates.", "o": ["loss", "embarrassment", "contempt", "lessons"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Brandy upbraided Michele for her selfishness.", "o": ["thanked", "scolded", "ignored", "praised"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Billboards sullied what used to be a beautiful, scenic drive.", "o": ["dotted", "improved", "ruined", "developed"], "a": 1}, {"q": "Find an ANTONYM for each bold word. After a long day's hike, our team reached the vertex of Mount Rainier.", "o": ["summit", "middle", "slope", "base"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The attrition of technology jobs in the slowing economy led to increased unemployment claims.", "o": ["difficulty", "addition", "loss", "salaries"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The tour manager attempted to appease the restless crowd by bringing out the opening act.", "o": ["enrage", "repay", "usurp", "excite"], "a": 0}, {"q": "My cousin Ladarius has amnesia from his head injury and can tell us", "o": ["details about the accident.", "nothing about the accident.", "everything about the accident.", "his memories about the accident."], "a": 1}, {"q": "Which of the following is most likely to appear verdant?", "o": ["a clear sky", "a mud puddle", "vanilla ice cream", "a field of clover"], "a": 3}, {"q": "With what is a tactile sensation most likely experienced?", "o": ["your imagination", "your hands", "your eyes", "your nose"], "a": 1}, {"q": "In a struggle of attrition, one side tries to defeat the other through what means?", "o": ["harassment", "reason", "lies", "the law"], "a": 0}, {"q": "Equestrian sports involve", "o": ["guns.", "ice.", "endurance.", "horses."], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

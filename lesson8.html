@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 8 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 8 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L8 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L8";
+const LESSON_NUM = 8;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Though some doubted their authenticity, scholars have verified Mark Twain's lost writings and included them in his canon.", "o": ["estate", "writing", "library", "catalog"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Grandmother hoped that James would ask Marian to be his betrothed.", "o": ["fiancée", "mentor", "roommate", "date"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The cadence of dozens of joggers moving together helps Dan stay energized for the long race.", "o": ["sound", "rhythm", "excitement", "distraction"], "a": 1}, {"q": "Find a SYNONYM for each bold word. During surgery, the patient will be insensate.", "o": ["energized", "swollen", "unaware", "sensitive"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Justin found it difficult to adjust to the strictures of military life.", "o": ["limitations", "routine", "opportunities", "challenges"], "a": 0}, {"q": "Find an ANTONYM for each bold word. After staying awake all night studying, Morris was insensate when the time came to take the test.", "o": ["tired", "dizzy", "sleeping", "aware"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Many accused the students of blasphemy for painting graffiti over the stained glass window in the church.", "o": ["crimes", "disrespect", "reverence", "insanity"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Detecting a rift among the cabinet ministers, the general decided to use force to usurp power from the civilian authority.", "o": ["restore", "seize", "win", "challenge"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Molly was never timid with her strictures about trends in fashion.", "o": ["objections", "opinions", "criticisms", "endorsements"], "a": 3}, {"q": "Find an ANTONYM for each bold word. In his closing argument, the attorney offered a soliloquy about his theory of the crime.", "o": ["dialogue", "apology", "oration", "description"], "a": 0}, {"q": "In which class are you most likely to discuss a denouement?", "o": ["literature", "geography", "biology", "geometry"], "a": 0}, {"q": "Where are you most likely to find a soliloquy?", "o": ["in a vault", "in a garage", "in an archive", "in a play"], "a": 3}, {"q": "Which of the following is most likely to be described as a renegade?", "o": ["a farmer", "an entrepreneur", "a double agent", "a journalist"], "a": 2}, {"q": "Which of the following most closely describes an edict?", "o": ["request", "command", "threat", "guideline"], "a": 1}, {"q": "A votary of a cause has what relationship to that cause?", "o": ["devotion", "indifference", "leadership", "administrative"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

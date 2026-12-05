@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Final Test 3 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Final Test 3 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F3 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>A Friend in Need</h2>
+    <p>The <b>genesis</b> of the Saint Bernard dog breed is inextricably bound to the mountain pass and the monastery that bear the same name. In the sixteenth century, the Saint Bernard Pass provided a route between Switzerland and Italy through the Alps. In 57 B.C.E. Julius Caesar attempted to secure safe passage over the Alps, but it was not until 7 or 6 B.C.E. that the Roman legions conquered the Alpine region and secured the pass. What would come to be known as the Saint Bernard Pass provided the most <b>expedient</b> route to the newly conquered province, Britannia. Later, the small path was improved to accommodate travelers and their carriages crossing the Alps.</p>
+    <p>The pass fell out of use for several hundred years before the monastery was built. It regained importance in medieval times, but was plagued by <b>marauders</b> who preyed on those using the pass. The Saint Bernard monastery was established in the pass about a millennium after the Romans first used it. Legend <b>postulates</b> that the Holy Saint Bernard of Montjou banished evil spirits and founded the monastery around 950. However, historical records of a meeting Saint Bernard had in 1086 renders that story unlikely. Experts believe that the monastery was actually founded around the year 1050. It included a hospice where travelers would receive three days&rsquo; free meals and lodging.</p>
+    <p>Traders traveling through the pass brought dogs to the monastery until the 1100s. Then the route was largely unused for several hundred years, and no new dogs entered the Saint Bernard Monastery. It was during this time that the Saint Bernard breed arose. Records from 1700 note the first mountain guides assigned to accompany travelers to the other side of the pass. The Saint Bernard&rsquo;s <b>metier</b> was to accompany guides, as the dogs&rsquo; excellent sense of direction proved most beneficial. Their broad chests were well suited to help clear paths for travelers, and the dogs also possessed an uncanny ability to maneuver through heavy fog and snowstorms, which have a <b>deleterious</b> effect on safe travel.</p>
+    <p>During the 200 years that the dogs served on the Saint Bernard Pass, approximately 2,000 <b>itinerants</b> were rescued. The dogs&rsquo; sense of direction, compassion for humans, and adaptations to the harsh weather combined in a <b>proclivity</b> for rescue that saw hundreds of thousands of travelers safely through the <b>travails</b> of the pass. The last documented rescue dates from 1897, when a twelve-year-old boy was found nearly frozen and was awakened by a dog. The feature most often associated with the Saint Bernard, along with the oversized build and red-and-white coloring, is the barrel strapped beneath the dog&rsquo;s neck. The barrel, however, appears to be nothing more than a <b>fabrication</b> of some imaginative author.</p>
+    <p>The Saint Bernard was established as a pure breed with standards by Heinrich Schumacher in Switzerland in the 1850s. Many of today&rsquo;s Saint Bernards can trace their <b>lineage</b> to the dogs bred by Schumacher. Saint Bernards have plenty to offer aside from their skill as lifesavers. The monks seem to think&mdash;and families in cooler climates around the world have come to agree&mdash;that the faithfulness, gentleness, and intelligence of this <b>redoubtable</b> breed makes Saint Bernards welcome additions to any household.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F3";
+const LESSON_NUM = 113;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Final Test 3";
+const QUESTIONS = [{"q": "As used in the first paragraph, <b>genesis</b> is least related to", "o": ["legend.", "beginning.", "origin.", "creation."], "a": 0}, {"q": "An ANTONYM for <b>expedient</b>, as used in the first paragraph, is", "o": ["dangerous.", "useful.", "inconvenient.", "practical."], "a": 2}, {"q": "As used in the second paragraph, <b>marauders</b> is most closely related to", "o": ["combatants.", "bullies.", "vagabonds.", "criminals."], "a": 3}, {"q": "To <b>postulate</b> most nearly means to", "o": ["assume.", "proclaim.", "know.", "doubt."], "a": 0}, {"q": "As used in paragraph three, <b>metier</b> is most closely related to", "o": ["talent.", "work.", "reward.", "instinct."], "a": 1}, {"q": "As used in the third paragraph, an ANTONYM for <b>deleterious</b> is", "o": ["gradual.", "blinding.", "harmless.", "dangerous."], "a": 2}, {"q": "As used in the fourth paragraph, <b>itinerants</b> are most closely related to", "o": ["freezing.", "fleeing.", "begging.", "traveling."], "a": 3}, {"q": "Which is a SYNONYM for <b>proclivity</b>?", "o": ["inclination", "passion", "talent", "duty"], "a": 0}, {"q": "Which of the following does not describe <b>travails</b>?", "o": ["difficult", "enjoyable", "arduous", "burdensome"], "a": 1}, {"q": "As used in the fourth paragraph, <b>fabrication</b> most nearly means", "o": ["illustration.", "description.", "invention.", "fantasy."], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 18 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 18 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L18 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L18";
+const LESSON_NUM = 18;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. His friends derided Eduardo for sacrificing his weekend to study for an exam that was still two weeks away.", "o": ["congratulated", "helped", "admired", "ridiculed"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Uncle Tommy had the effrontery to suggest that the children should eat dinner on the back porch because they were wearing clothes he didn't like.", "o": ["cleverness", "audacity", "wisdom", "thoughtlessness"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Afraid of being accused of hypocrisy, the author of the popular weight-loss book was careful to dispose of her cupcake wrappers several blocks away from her office.", "o": ["falseness", "sincerity", "dedication", "carelessness"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The Gales braced for the impending tornado underground in the storm cellar.", "o": ["violent", "unpredictable", "routine", "imminent"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Originality is one of several criteria judges use to determine which entry will win the grand prize at the science fair.", "o": ["precedent", "destruction", "gravity", "standards"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Though it was supposed to be a political satire, local critics dismissed the experimental drama as being bereft of social conscience.", "o": ["trained", "stripped", "packed", "devoid"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The detective needed to gather all the pertinent facts as he reconstructed the events on the night of the break-in.", "o": ["irrelevant", "interesting", "important", "illicit"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Although the poisoning was an accident, Vicki feared retribution when the old oak trees on her street died.", "o": ["reward", "punishment", "notoriety", "recognition"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Gandhi espoused nonviolent resistance to oppression, a philosophy later adopted by Martin Luther King Jr.", "o": ["embraced", "rejected", "advocated", "denied"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Dormitory rules proscribe loud music after 10:00 p.m. on weeknights.", "o": ["govern", "tolerate", "prohibit", "encourage"], "a": 3}, {"q": "When a suggestion meets with derision, how do people most likely feel about it?", "o": ["intimidated", "scornful", "attracted", "suspicious"], "a": 1}, {"q": "Which of the following is most likely to be considered a hypocrite?", "o": ["a doctor who smokes", "a teacher who reads", "a criminal who lies", "a dentist who flosses"], "a": 0}, {"q": "Once something is promulgated, it is least likely to be", "o": ["accepted.", "newsworthy.", "understood.", "secret."], "a": 3}, {"q": "The right to petition the government for redress of grievances means that Americans can ask their government to", "o": ["repeat wrongs.", "deny wrongs.", "correct wrongs.", "admit wrongs."], "a": 2}, {"q": "A regime is most closely related to which of the following?", "o": ["a corporation", "a military", "a government", "a charity"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

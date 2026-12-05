@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Midterm Test 1 (Lessons 1&ndash;10)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Midterm Test 1 (Lessons 1&ndash;10)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: M1 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Extra, Extra! Read All About It!</h2>
+    <p>In Renaissance Europe, handwritten newsletters circulated privately among merchants who passed along information about everything from wars and economic conditions to social customs and stories of human interest. With the <b>advent</b> of the printing press came the first printed forerunners of the newspaper. These documents appeared in Germany in the late 1400s in the form of news pamphlets called &ldquo;broadsides.&rdquo; The earliest American newspapers developed to spread news of colonial political concerns as well as to report on events of local interest. These early newspapers were produced for <b>opulent</b>, highly educated people who could afford the yearly subscriptions.</p>
+    <p>The growth of colonial newspapers <b>correlated</b> with the growing belief that information should be independent from governmental control. Newspaper publishers in the seventeenth and eighteenth centuries played more than just a <b>peripheral</b> role in the colonies&rsquo; decision to break from England. The struggle of the colonies to be free from English control helped shape the concept of an independent press. As early as 1690, colonial newspapers sought <b>autonomy</b>, yet publishers relied on the <b>munificence</b> of Britain for printing the paper. The council of the Massachusetts Bay Colony approved all content. The British government found the idea of an independent colonial newspaper <b>disconcerting</b>. In 1721, Benjamin Franklin&rsquo;s older brother James published items in his paper, The New-England Courant, without the official seal of the government. The British government considered him a <b>renegade</b> and jailed him like a common criminal.</p>
+    <p>In 1833, Benjamin Day created the first successful &ldquo;penny paper&rdquo;&mdash;a newspaper that published advertising to decrease the cost to customers. Day&rsquo;s paper, the New York Sun, published sensationalized news and reported local gossip. Readers could now buy papers daily rather than pay the one lump sum of a subscription. Day also hired newsboys, who would employ <b>histrionics</b> to interest people in the news. People would buy papers from newsboys, who stood on busy street corners and shouted the headlines to passersby.</p>
+    <p>Many early newspapers failed, but <b>perspicacious</b> investors could see the potential for growth in the industry. Newspaper publishing ventures soon turned profitable as the popularity of newspapers spread to communities of immigrants and people on the frontier. In the antebellum South and beyond, African American newspapers expressed the need for social change. Ethnic and Native American newspapers met the needs of a growing America. Specialty papers like the North Star, founded by abolitionist leader Frederick Douglass, became voices against the <b>thralldom</b> of African Americans and women.</p>
+    <p>The <b>nascent</b> women&rsquo;s movement gained a minor toehold in the beginning of the eighteenth century. In 1738, Elizabeth Timothy took over editing responsibilities for the South Carolina Gazette after the death of her husband, and she is recognized today as the first female American newspaper editor. Other notable examples of female pioneers in the publishing industry include Anna Zenger, a proponent of free press, and journalist Ida B. Wells, a crusader for civil rights.</p>
+    <p>Newspapers have played an important role in America&rsquo;s social environment since colonial times, when the colonial press led the quest for national independence by <b>inculcating</b> the public with strident messages of political injustice and unrest. Two hundred years later, social activists of the 1960s resurrected the idea of newspapers as a voice of the downtrodden in America. Even today, in an era of high-speed electronic communication, newspapers still create a sense of community for the people they serve.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "M1";
+const LESSON_NUM = 101;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Midterm Test 1";
+const QUESTIONS = [{"q": "Which of the following would be least likely to be described as <b>peripheral</b>?", "o": ["whole", "center", "edge", "boundary"], "a": 1}, {"q": "In the fifth paragraph, <b>nascent</b> is a SYNONYM for all of the following EXCEPT which?", "o": ["budding", "emerging", "arising", "dwindling"], "a": 3}, {"q": "<b>Histrionics</b> is most closely related to behavior that is", "o": ["laudable.", "theatrical.", "calming.", "dignified."], "a": 1}, {"q": "Which of the following is most closely related to <b>thralldom</b>?", "o": ["freedom", "fascination", "slavery", "illness"], "a": 2}, {"q": "Who are people least likely to be described as <b>opulent</b>, as the word is used in the passage?", "o": ["royalty", "tycoons", "servants", "celebrities"], "a": 2}, {"q": "As used in the passage, <b>perspicacious</b> means", "o": ["selfish.", "apt.", "wealthy.", "shrewd."], "a": 3}, {"q": "If two things are <b>correlated</b>, they are", "o": ["different.", "related.", "similar.", "complex."], "a": 1}, {"q": "As used in paragraph two, <b>disconcerting</b> most closely means", "o": ["upsetting.", "engaging.", "understanding.", "intriguing."], "a": 0}, {"q": "All of the following are SYNONYMS for the word <b>renegade</b>, as it is used in the passage, EXCEPT which?", "o": ["rebel", "criminal", "traitor", "hero"], "a": 3}, {"q": "An ANTONYM for <b>munificence</b> is", "o": ["selfishness.", "influence.", "generosity.", "stinginess."], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 13 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 13 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L13 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L13";
+const LESSON_NUM = 13;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The actress could not choose between the prestigious Broadway part and her regular television role, so she opted to appear in both of the concurrent productions.", "o": ["popular", "disparate", "simultaneous", "demanding"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Tabloid newspapers often change the meaning of a statement by presenting it without providing the context in which it originally occurred.", "o": ["circumstances", "mood", "meaning", "reaction"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Liz declined the invitation, since she knew the heat of Ceylonese cuisine was more than she could take.", "o": ["beaches", "theaters", "saunas", "cooking"], "a": 3}, {"q": "Find a SYNONYM for each bold word. A traffic citation enjoins the recipient to pay a fine or to appear in court.", "o": ["forbids", "commands", "requests", "prohibits"], "a": 1}, {"q": "Find a SYNONYM for each bold word. The genesis for Erik's business idea was when Pat mentioned that he did not want a pet, but that he wanted a dog to run with.", "o": ["origin", "outcome", "result", "success"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Though the same could not necessarily be said of his business practices, Andrew Carnegie's private altruism was legendary.", "o": ["selfishness", "generosity", "immaturity", "charity"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Since Martin could not seem to refrain from making crass comments, I decided not to bring him to the wedding.", "o": ["serious", "loud", "tasteless", "delicate"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Rather than debase the office with a long, sordid inquiry, Rachel chose to resign quietly.", "o": ["expose", "glorify", "cheapen", "preoccupy"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Kathryn could not seem to reconcile herself to the fact that her mother's promotion meant changing schools for her senior year.", "o": ["resist", "accept", "admit", "realize"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Padraig would remember the emergency of the mudslide as the genesis of his career in medicine.", "o": ["inspiration", "end", "highlight", "birth"], "a": 1}, {"q": "If students are enjoined from leaving campus during school hours, that means that they are", "o": ["permitted to leave campus.", "encouraged to leave campus.", "forbidden to leave campus.", "discouraged from leaving campus."], "a": 2}, {"q": "Before an extemporaneous speech, which of the following is Cherrie most likely to do?", "o": ["clear her throat", "prepare note cards", "rehearse with a friend", "memorize the outline"], "a": 0}, {"q": "When Janice is experiencing a malaise, she feels", "o": ["joyful.", "energetic.", "ill.", "elated."], "a": 2}, {"q": "If neighbors need to reconcile, then they are currently", "o": ["amicable.", "feuding.", "cordial.", "blaming."], "a": 1}, {"q": "The stock market crash of 1929 led to a decade of travail. Which of the following least describes travail?", "o": ["suffering", "anguish", "hardship", "inactivity"], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 19 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 19 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L19 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L19";
+const LESSON_NUM = 19;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Many Italian artists worked under the aegis of the powerful Borgia family.", "o": ["attention", "sponsorship", "ire", "fear"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Even though their value was entirely sentimental, Aunt Mildred cherished the baubles she had collected from her admirers through the years.", "o": ["forks", "trinkets", "letters", "proposals"], "a": 1}, {"q": "Find a SYNONYM for each bold word. My grandmother was very superstitious and considered even the most common daily occurrences to be portentous.", "o": ["ominous", "insignificant", "interesting", "entertaining"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Because of his children's illness, Mr. Tate gave us a reprieve on our deadline.", "o": ["escape", "respite", "option", "hint"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Lewis and Clark's mission was to find a viable route to the Pacific Ocean.", "o": ["actual", "safe", "workable", "convoluted"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Trey's approval of forming a neighborhood watch was consolidated when his garden statuary was vandalized.", "o": ["disregarded", "reversed", "destroyed", "strengthened"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Leigh decided to consolidate the contents of many small bags into one main bag.", "o": ["unite", "combine", "separate", "remove"], "a": 2}, {"q": "Find an ANTONYM for each bold word. While studying for her pre-med finals, La Tasha had an epiphany that her true calling was the law.", "o": ["fear", "awareness", "message", "suspicion"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The nominee was gifted with so stentorian a voice that she could captivate large groups without the need for amplification.", "o": ["monotonous", "commanding", "charismatic", "quiet"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Erika preferred to wear pendulous jewelry because she felt that it was particularly dramatic.", "o": ["immobile", "expensive", "understated", "flowing"], "a": 0}, {"q": "Which of the following best describes an epiphany?", "o": ["evolutionary", "vague", "gradual", "sudden"], "a": 3}, {"q": "A portent is most related to things in the", "o": ["pantry.", "library.", "future.", "subconscious."], "a": 2}, {"q": "Which of the following is most related to tenure?", "o": ["pay rate", "time period", "authority", "hobbies"], "a": 1}, {"q": "Which of the following professions most needs to be pragmatic?", "o": ["poet", "philosopher", "general", "historian"], "a": 2}, {"q": "Which of the following is least likely to describe a reprieve from a responsibility?", "o": ["inconvenient", "temporary", "welcome", "relief"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

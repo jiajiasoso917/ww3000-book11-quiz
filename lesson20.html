@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 20 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 20 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L20 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L20";
+const LESSON_NUM = 20;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Robert rushed home from school, knowing his mother would excoriate him if his room was still a mess by the time she got home from work.", "o": ["forgive", "punish", "berate", "deride"], "a": 2}, {"q": "Find a SYNONYM for each bold word. One of Anna's idiosyncratic habits was that she always served dessert first.", "o": ["quirky", "unfortunate", "grisly", "flawed"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Ms. Morse's pedagogical talents were such that she could make calculus accessible to even the most confused.", "o": ["mathematical", "intimidating", "teaching", "illustrative"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Even after watching the debate, Greg did not develop a stance on capital punishment.", "o": ["justification", "opinion", "grip", "objection"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Though she wanted to continue studying, Dawn feared the deleterious effects of staying up all night on her ability to concentrate during the exam.", "o": ["intellectual", "creative", "somnolent", "harmful"], "a": 3}, {"q": "Find an ANTONYM for each bold word. His uncle's grisly war stories gave Patrick nightmares.", "o": ["typical", "unbelievable", "horrible", "pleasant"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Thanksgiving at the McKinleys' house was a day long parade of family idiosyncrasies.", "o": ["recipes", "stories", "habits", "normalities"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The pharmacist warned Alex that the antibiotics could negate the effectiveness of other medicine he might be taking.", "o": ["enhance", "reduce", "obstruct", "affect"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Ginnie continued to send handwritten thank-you notes, even though her friends assured her that e-mail had made them passé.", "o": ["unnecessary", "fashionable", "pretentious", "outmoded"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Sam hid his antipathy to parsnips so as not to offend his hostess.", "o": ["disgust", "allergy", "fondness", "aversion"], "a": 2}, {"q": "Ambidextrous writers can write with", "o": ["their mouth.", "their left hand.", "either hand.", "their feet."], "a": 2}, {"q": "Which of the following is most likely to be a pedagogue?", "o": ["a dairy farmer", "a scoutmaster", "a shopkeeper", "a pastry chef"], "a": 1}, {"q": "A preponderance is least related to", "o": ["the majority.", "superiority.", "importance.", "surprises."], "a": 3}, {"q": "A stance is most closely related to which of the following?", "o": ["feet", "arms", "head", "eyes"], "a": 0}, {"q": "A grisly scene is least likely to be described as", "o": ["grim.", "ghastly.", "attractive.", "harsh."], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

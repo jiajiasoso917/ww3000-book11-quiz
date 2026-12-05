@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 4 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 4 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L4 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L4";
+const LESSON_NUM = 4;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Viking marauders pillaged villages along the Atlantic coast.", "o": ["inhabited", "built", "abandoned", "plundered"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Many fugitives try to travel incognito.", "o": ["alone", "together", "unrecognized", "frequently"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Mark would not give up his hapless attempts at a writing career despite repeated failure.", "o": ["addictive", "unfortunate", "successful", "repeated"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Premeditated murder is among the most heinous of crimes.", "o": ["illegal", "regrettable", "savage", "evil"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Gross anatomy, a class taken in the first year of medical school, indoctrinates some students and convinces others to pursue a different career.", "o": ["trains", "changes", "graduates", "needs"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The uninitiated should be circumspect about mountain biking.", "o": ["excited", "reckless", "careful", "fearful"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Running for political office requires great composure under the constant attacks from opponents and scrutiny from the media.", "o": ["money", "calm", "agitation", "thievery"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Ms. Diaz was appointed interim principal after Mr. Gresham's sudden departure.", "o": ["substitute", "permanent", "emergency", "temporary"], "a": 1}, {"q": "Find an ANTONYM for each bold word. By donning a blonde wig and dark glasses, Bridget was able to walk incognito through her neighborhood.", "o": ["disguised", "recognized", "quietly", "well-dressed"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Religious cults provide more indoctrination than spiritual guidance.", "o": ["training", "commercials", "objectivity", "humor"], "a": 2}, {"q": "Which of the following is most likely to be found in the environs of a major city?", "o": ["a neighboring state", "suburbs", "rural areas", "countries"], "a": 1}, {"q": "Where is a robin's egg most likely to be ensconced?", "o": ["in a nest", "on a shelf", "in a cupboard", "in a pantry"], "a": 0}, {"q": "Lost in a reverie about her upcoming vacation, when the teacher called on her, Annie was", "o": ["frightened.", "thrilled.", "unprepared.", "ready."], "a": 2}, {"q": "Which is most likely to build an edifice?", "o": ["a science class", "a bird in a tree", "a child on a beach", "generations of researchers"], "a": 3}, {"q": "Carson craved being autonomous at work so he could be", "o": ["supervised.", "independent.", "realistic.", "important."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

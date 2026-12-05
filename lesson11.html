@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 11 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 11 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L11 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L11";
+const LESSON_NUM = 11;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Covering her mouth and nose with a scarf, Lori tried to attenuate the harshness of the bitter cold air.", "o": ["decrease", "warm", "increase", "avoid"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Sunday noise ordinances impinged on residents' rights to tend to their yards during their time off from work.", "o": ["allowed", "overlooked", "threatened", "encroached"], "a": 3}, {"q": "Find a SYNONYM for each bold word. It struck Raul as an oxymoron when Shana told him to \"act naturally.\"", "o": ["contradiction", "impossibility", "joke", "insult"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Chris annoyed his friends by assuming \"Work now; play later\" was a postulate they all accepted.", "o": ["ethic", "guideline", "goal", "principle"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Jason only makes his famous peach pie in late summer, because he refuses to use fruit that is not perfectly succulent.", "o": ["grown", "juicy", "ready", "aromatic"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The chef's skilled fingers made it look effortless to attenuate the dough into long ropes to be cut into spaghetti.", "o": ["stretch", "shape", "fatten", "roll"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Rumors that his death was faked circulated for a century before the family allowed his body to be disinterred and proven to be that of Jesse James.", "o": ["disturbed", "buried", "tested", "identified"], "a": 1}, {"q": "Find an ANTONYM for each bold word. When it came to appeasing Nat's sweet tooth, ice cream would prevail over cake every time.", "o": ["win", "dominate", "lose", "weaken"], "a": 2}, {"q": "Find an ANTONYM for each bold word. When Juan's parents asked if he would like to spend his junior year abroad, he responded with an unequivocal \"yes.\"", "o": ["ambiguous", "ungrateful", "emotional", "hysterical"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Diana was accustomed to her small car, and she found it difficult to adjust to driving a behemoth like her friend's van.", "o": ["vehicle", "size", "car", "miniature"], "a": 3}, {"q": "A large tree impinged on our porch roof during the storm. The tree", "o": ["threatened it.", "blew off it.", "crashed on it.", "cast a shadow on it."], "a": 2}, {"q": "How much do you have when you have a plenitude of something?", "o": ["a shortage", "enough", "an abundance", "an excess"], "a": 2}, {"q": "What can be said of a trend that prevails?", "o": ["It is widespread.", "It is new.", "It is weakening.", "It is over."], "a": 0}, {"q": "Which sense is offended by something that has putrefied?", "o": ["sight", "smell", "touch", "hearing"], "a": 1}, {"q": "Which of the following most nearly relates to vicissitudes?", "o": ["incisions", "food", "fluctuations", "travel"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

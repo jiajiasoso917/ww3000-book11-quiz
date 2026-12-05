@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 9 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 9 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L9 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L9";
+const LESSON_NUM = 9;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The loops of the roller coaster made me queasy.", "o": ["frightened", "nauseous", "angry", "quiet"], "a": 1}, {"q": "Find a SYNONYM for each bold word. After enjoying the hospitality of friends, it is nice to reciprocate as soon as possible.", "o": ["repay", "thank", "praise", "ignore"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Eduardo enjoyed fabricating model airplanes from kits.", "o": ["flying", "buying", "building", "displaying"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Jake's reluctance to fly borders on being a phobia.", "o": ["quirk", "fear", "aversion", "allergy"], "a": 1}, {"q": "Find a SYNONYM for each bold word. It requires a great deal of bravado to participate in professional wrestling.", "o": ["skill", "strength", "bravery", "resilience"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Charlotte annoyed her friends by being blase about meeting the president.", "o": ["excited", "indifferent", "calm", "secretive"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Even though he deserved it, Robbie was queasy at the thought of asking for a raise.", "o": ["nervous", "calm", "arrogant", "ill"], "a": 1}, {"q": "Find an ANTONYM for each bold word. We relegated the matter of dispersing the budget surplus to the subcommittee for a vote.", "o": ["assigned", "demoted", "mentioned", "withheld"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Maria and Lou worked out a reciprocal agreement that allowed them both one night of babysitting and one night of leisure every weekend.", "o": ["balanced", "unfair", "one-sided", "secret"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Mr. Anderson's proclivity for essay assignments made him an intimidating teacher for some students.", "o": ["inclination", "aversion", "talent", "fondness"], "a": 1}, {"q": "Which saying best reflects reciprocity?", "o": ["Do unto others as you would have them do unto you.", "A stitch in time saves nine.", "A bird in the hand is worth two in the bush.", "An ounce of prevention is worth a pound of cure."], "a": 0}, {"q": "Which of the following is the best example of a domicile?", "o": ["a library", "an apartment", "a gym", "an office"], "a": 1}, {"q": "To make something appear lilliputian is to make it seem", "o": ["tiny.", "fierce.", "fast.", "important."], "a": 0}, {"q": "Trey looked for a projectile to scare the approaching badger. Trey wanted something to", "o": ["burn.", "brandish.", "eat.", "throw."], "a": 3}, {"q": "If a club's membership is disparate, it is most likely", "o": ["small.", "diverse.", "widespread.", "uniform"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

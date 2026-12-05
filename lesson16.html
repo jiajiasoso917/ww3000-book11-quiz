@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 16 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 16 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L16 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L16";
+const LESSON_NUM = 16;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. After taking his exams, Diego loaded all his chattels into his truck and headed home for summer vacation.", "o": ["responsibilities", "property", "friends", "cousins"], "a": 1}, {"q": "Find a SYNONYM for each bold word. The pep squad did their best to counteract the listlessness of the fans at the football game.", "o": ["apathy", "anger", "disgust", "energy"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Eager to explore life beyond the pasture lands, Chuck applied to colleges at every metropolis in the country.", "o": ["hamlet", "city", "village", "suburb"], "a": 1}, {"q": "Find a SYNONYM for each bold word. We sequestered ourselves all weekend to meet the Monday deadline.", "o": ["punished", "admonished", "amused", "secluded"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Hal tried to subvert the school dress code by printing and circulating his own version of the rules.", "o": ["ridicule", "endorse", "undermine", "overrule"], "a": 2}, {"q": "Find an ANTONYM for each bold word. A high fever left Moira so listless that she hardly left her bedroom for four days.", "o": ["indifferent", "weak", "spiritless", "enthusiastic"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Since she was a generally tidy person, all Ellie's house needed was a perfunctory straightening to prepare for visitors.", "o": ["major", "quick", "thorough", "surface"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Ward's father threatened to sequester the car all weekend if he delayed painting the living room any longer.", "o": ["bestow", "seize", "hide", "enjoy"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Barbara and Taria stopped at the gas station, the grocery store, the florist, the bakery, and the card shop before arriving at the hospital, the terminus of their odyssey.", "o": ["periphery", "layover", "purpose", "beginning"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Max was unprepared for the virulent criticism he received at his first writers' workshop meeting.", "o": ["endless", "benevolent", "constructive", "passionate"], "a": 1}, {"q": "Which of the following is least related to chattel?", "o": ["furniture", "livestock", "real estate", "appliances"], "a": 2}, {"q": "Which of the following is most likely to be described as commodious?", "o": ["a bathroom", "a ballroom", "a bedroom", "a broom closet"], "a": 1}, {"q": "Limbo has the least to do with which of the following?", "o": ["attention", "neglect", "transition", "disregard"], "a": 0}, {"q": "Which of the following is least likely to describe a virulent outbreak of food poisoning?", "o": ["deadly", "dangerous", "widespread", "harmless"], "a": 3}, {"q": "A metropolitan city is most likely to be described as", "o": ["important.", "scary.", "polluted.", "crowded."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

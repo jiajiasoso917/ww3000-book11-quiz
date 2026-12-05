@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 5 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 5 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L5 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L5";
+const LESSON_NUM = 5;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Her complicated teaching method makes simple subjects abstruse.", "o": ["easier", "intense", "difficult", "boring"], "a": 2}, {"q": "Find a SYNONYM for each bold word. If the club doubted Toby's penitence after he missed the fundraiser, his hard work at every subsequent event convinced them.", "o": ["regret", "embarrassment", "anger", "pride"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The squad knew that practice was the key to winning, so their acquiescence to the intense rehearsal schedule came without a murmur of objection.", "o": ["support", "dissent", "acceptance", "commitment"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The car salesperson's customers appreciated his probity.", "o": ["curiosity", "honesty", "fitness", "intelligence"], "a": 1}, {"q": "Find a SYNONYM for each bold word. After a heated debate, the manager acquiesced to Vance's demand for a raise.", "o": ["left", "complied", "disagreed", "shouted"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The surfeit of ice cream varieties at the Dream Cream Ice Cream Parlor made it hard for Luz to decide which one she wanted in her sundae.", "o": ["abundance", "disrepair", "scarcity", "collection"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Judging from that gory movie he took me to, Brian has unsavory tastes in film.", "o": ["wholesome", "laughable", "poor", "offensive"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The bank would stand for no improprieties from the tellers when it came to the way they handled their cash.", "o": ["mistakes", "accidents", "decorum", "recommendations"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Mark was penitent about forgetting to pick up his grandparents at the airport.", "o": ["angry", "tranquil", "unsure", "unapologetic"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The intellectual edifice of art history has accrued over many years through the work of artists and scholars.", "o": ["happened", "prospered", "wavered", "decreased"], "a": 3}, {"q": "Something with an unsavory aroma smells", "o": ["sweet.", "floral.", "unpleasant.", "delicious."], "a": 2}, {"q": "Which of the following is most likely to accrue?", "o": ["beach erosion", "freshly planted flowers", "an infected wound", "vacation time at a job"], "a": 3}, {"q": "Nathan inveigled concert money from his mother by", "o": ["flattery.", "struggling.", "threatening.", "reasoning."], "a": 0}, {"q": "A revelation makes what was unknown", "o": ["hidden.", "forgotten.", "irrelevant.", "known."], "a": 3}, {"q": "Purporting to be related to someone means to", "o": ["doubt your kinship.", "suspect your kinship.", "imply your kinship.", "deny your kinship."], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

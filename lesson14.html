@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 14 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 14 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L14 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L14";
+const LESSON_NUM = 14;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Ross buttressed his argument that he deserved a promotion by charting sales increases in the years since he was first hired.", "o": ["proved", "strengthened", "illustrated", "punctuated"], "a": 1}, {"q": "Find a SYNONYM for each bold word. To enhance cultural awareness, the community center setup an ecumenical center and encouraged discussions there.", "o": ["international", "open", "selective", "universal"], "a": 3}, {"q": "Find a SYNONYM for each bold word. No matter what shocks he encountered in her work as a counselor, Coretta kept it hidden behind her blase facade.", "o": ["appearance", "smile", "personality", "eyeglasses"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The advent of World War II made the debate about whether it was appropriate for women to work outside the home moot.", "o": ["irrelevant", "heated", "important", "accelerate"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Wayne chose not to battle the storm, but he vowed to see the pinnacle of Mt. Everest someday.", "o": ["snow", "view", "base", "peak"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Barry was a hindrance to the group's progress, as he tended to be dilatory in completing his part of the work.", "o": ["thorough", "prompt", "dedicated", "sloppy"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The topic of Claudia's curfew is mooted at the dinner table at least once weekly.", "o": ["discussed", "suggested", "debated", "decided"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Summer classes were in abeyance while the school's boiler was brought up to code.", "o": ["disrepair", "use", "suspension", "uncertainty"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The city of Jerusalem is sacrosanct to Christians, Muslims, and Jews.", "o": ["exotic", "common", "secular", "sacred"], "a": 2}, {"q": "Find an ANTONYM for each bold word. A tenet of the practice of medicine is to do no harm.", "o": ["rule", "option", "lie", "suggestion"], "a": 2}, {"q": "When she was offered a salary \"commensurate with her experience,\" how did Sara expect to be paid?", "o": ["at a higher rate than her last job", "at a lower rate than she deserved", "without regard to her experience", "proportionately with her experience"], "a": 3}, {"q": "Which way is a building's facade most likely to face?", "o": ["toward the street", "toward the pool", "toward the setting sun", "toward the neighboring building"], "a": 0}, {"q": "Which of the following best describes a gargoyle?", "o": ["charming", "grotesque", "functional", "warm"], "a": 1}, {"q": "When Aunt Iva reflected on the pinnacle of her career, she was thinking about its", "o": ["beginning.", "low point.", "high point.", "end."], "a": 2}, {"q": "Upon what does something sensuous act?", "o": ["a stage", "the intellect", "the senses", "a weakness"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

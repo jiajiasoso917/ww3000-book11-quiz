@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 1 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 1 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L1 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L1";
+const LESSON_NUM = 1;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Although she is a novice, Rena exudes confidence in her abilities.", "o": ["disguises", "lacks", "exhibits", "suppresses"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The president convened a cabinet meeting.", "o": ["summoned", "forgot", "dismissed", "remembered"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Most urban legends are based on apocryphal stories.", "o": ["accurate", "spurious", "historical", "authentic"], "a": 1}, {"q": "Find a SYNONYM for each bold word. The river circled the periphery of the city.", "o": ["suburbs", "center", "edge", "harbor"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The scale's needle vacillated between four and five grams before finally settling between the two.", "o": ["tended", "balanced", "wavered", "struggled"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Paul was a valued party guest because of his skill as a raconteur.", "o": ["clown", "bore", "comic", "friend"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Laura used subterfuge to escape punishment for cutting class.", "o": ["lies", "enemies", "skill", "honesty"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Lorenzo was mortified by his fall in the lunchroom.", "o": ["pleased", "angered", "injured", "shamed"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Yolanda's habit of studying with expedient memory devices, rather than taking the time to truly learn the material, proved a failure in the end.", "o": ["speedy", "inconvenient", "direct", "impersonal"], "a": 1}, {"q": "Find an ANTONYM for each bold word. High-level mathematics can be arcane to the layperson.", "o": ["mysterious", "useful", "unimportant", "simple"], "a": 3}, {"q": "Which of the following would you most likely use to gesticulate?", "o": ["a lantern", "your hands", "flowers", "a pencil"], "a": 1}, {"q": "Incremental change happens", "o": ["in huge leaps.", "a little at a time.", "in unknown amounts.", "without outside help."], "a": 1}, {"q": "In which of the following situations are you likely to find levity?", "o": ["at a funeral", "during a final exam", "at a party", "standing in a long line"], "a": 2}, {"q": "Which of the following is most likely to be described as imperturbable?", "o": ["a rodeo bull", "a killer bee", "a wild bear", "a guide dog"], "a": 3}, {"q": "Peripheral vision relates to things you can see", "o": ["to the side.", "straight ahead.", "in the dark.", "moving quickly."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

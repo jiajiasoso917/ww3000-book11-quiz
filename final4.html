@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Final Test 4 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Final Test 4 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F4 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Salt Shakes an Empire</h2>
+    <p>Until the mid-twentieth century, India was under the rule of the <b>behemoth</b> known as the British Empire. Mohandas &ldquo;Mahatma&rdquo; Gandhi, the father of India&rsquo;s independence from the Empire, pioneered civil disobedience to bring about India&rsquo;s freedom. An important <b>tenet</b> of Gandhi&rsquo;s teaching was that protesters utilize nonviolence as a show of strength to bring about change. The Salt March of 1930 was a historic campaign Gandhi led to protest the injustices imposed on the Indian people by the British Government&mdash;in this case, the issue was salt.</p>
+    <p>Salt was vital to the health and economy of India, and British taxes on salt had an <b>inordinate</b> impact on the most impoverished sectors of Indian society. Not only did the salt laws force people out of commercial trade, but Indian citizens also had to pay a tax on the salt required for food preservation and preparation. Even the salt required for <b>sacrosanct</b> cultural rituals was subject to taxation.</p>
+    <p>Over many years, resentment against the British grew, and citizens across India increasingly disapproved of the British government&rsquo;s practices. Gandhi decided these injustices should be endured no longer and found tremendous support for his cause. Before talk of protest, Gandhi tried to <b>reconcile</b> the people&rsquo;s differences with the government by writing about their displeasure to Lord Irwin, Viceroy of India. He wrote of the inequities of British colonial rule and of his intentions to peacefully break the salt laws.</p>
+    <p>The resulting Salt March attracted <b>disparate</b> participants from all sections of Indian society, drawing people from large cities as well as from the <b>bucolic</b> Indian countryside. Setting out from Gandhi&rsquo;s religious retreat near Ahmedabad in the spring of 1930, the march began with Gandhi and seventy-eight <b>zealous</b> followers who began the long 240-mile walk to Dandi on the Arabian Sea. At the beginning of the march, Gandhi had only a few hundred followers, but as they made their way toward Dandi, thousands more joined them. Local officials even resigned to show their support. When they arrived at the western shore of India, Gandhi made his own salt from the seawater, as had always been the practice in India, in an act of civil disobedience against the British rule.</p>
+    <p>The march sparked widespread acts of protest across the country in opposition to the salt laws. As the protest grew along both coastlines, the British <b>flaunted</b> their power with violent attacks on activists. As people scooped up handfuls of salt all along the coasts, police considered their actions <b>tantamount</b> to revolt and used clubs to knock the salt from protesters&rsquo; hands. When force failed, thousands of satyagrahis (soldiers of civil disobedience) were arrested, but others continued. To suppress the strength of the movement, Gandhi was woken from his sleep while staying in a village near the sea where he and his followers continued to make salt and was arrested on May 4, 1930. However, the incarceration of the movement&rsquo;s leader did not bring about the <b>abeyance</b> of defiance the British government had hoped for, nor did the arrest of over sixty thousand Indians for their acts of civil disobedience during the Salt March.</p>
+    <p>Gandhi was eventually released in 1931. After his release, the <b>imperturbable</b> activist continued to work tirelessly toward Indian independence. India finally became a sovereign nation once again in August 1947. Gandhi died a mere five months later. His message of nonviolent protest has reverberated around the world and has been a strategy successfully employed during the United States civil-rights movement and proponents of freedom everywhere.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F4";
+const LESSON_NUM = 114;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Final Test 4";
+const QUESTIONS = [{"q": "As used in the first paragraph, <b>behemoth</b> is least related to", "o": ["antiquity.", "hugeness.", "vastness.", "power."], "a": 0}, {"q": "All of the following are SYNONYMS for <b>tenet</b> EXCEPT", "o": ["principle.", "belief.", "suggestion.", "truth."], "a": 2}, {"q": "As used in the second paragraph, <b>inordinate</b> is most closely related to", "o": ["punitive.", "excess.", "lack.", "subtlety."], "a": 1}, {"q": "As used in this passage, <b>sacrosanct</b> most nearly means", "o": ["holy.", "culinary.", "casual.", "mundane."], "a": 0}, {"q": "As used in the third paragraph, to <b>reconcile</b> is most closely related to", "o": ["discussing plans.", "repairing communication.", "achieving independence.", "reaching agreement."], "a": 3}, {"q": "As used in the fourth paragraph, an ANTONYM for <b>disparate</b> is", "o": ["impassioned.", "different.", "solemn.", "similar."], "a": 3}, {"q": "As used in paragraph four, <b>bucolic</b> most closely means", "o": ["sophisticated.", "rustic.", "dusty.", "lush."], "a": 1}, {"q": "Which of the following is NOT a SYNONYM for <b>zealous</b>?", "o": ["enthusiastic", "insane", "fervent", "passionate"], "a": 1}, {"q": "Which of the following is NOT a SYNONYM for <b>flaunted</b>, as used in the fifth paragraph?", "o": ["exhibited", "displayed", "paraded", "disguised"], "a": 3}, {"q": "As used in the fifth paragraph, an ANTONYM for <b>tantamount</b> is", "o": ["opposite.", "equivalent.", "the same as.", "comparable."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

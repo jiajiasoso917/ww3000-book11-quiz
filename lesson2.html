@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 2 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 2 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L2 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L2";
+const LESSON_NUM = 2;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Owning a vintage limited edition Rolls Royce is a display of great opulence.", "o": ["intelligence", "skill", "wealth", "rudeness"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Reid was disconcerted by the stranger's barrage of personal questions.", "o": ["charmed", "flustered", "enlightened", "pleased"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Some sports fans can get choleric when they think a referee makes a bad call.", "o": ["giddy", "self-righteous", "disappointed", "angry"], "a": 3}, {"q": "Find a SYNONYM for each bold word. The police are seeking a marauder whose reputation has made people all over Connecticut feel unsafe in their homes.", "o": ["thief", "shoplifter", "racketeer", "embezzler"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Fresh air and sunshine can have a therapeutic effect on people.", "o": ["sickening", "healthful", "terrifying", "depressing"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Grandmother wished she had a more utilitarian design.", "o": ["awkward", "impractical", "realistic", "overbearing"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Melinda's clients valued her patrician style of interior design.", "o": ["unrefined", "elegant", "stingy", "inherited"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Her father knew Lina was sick when she remained phlegmatic even when he offered to take her out for a pancake breakfast.", "o": ["calm", "excited", "belligerent", "practical"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Sonya's choleric brother was always unpredictable in public.", "o": ["funny", "excitable", "calm", "nervous"], "a": 2}, {"q": "Find an ANTONYM for each bold word. As soon as they started hitting below the belt, the referee interposed himself between the boxers.", "o": ["intervened", "removed", "relaxed", "positioned"], "a": 1}, {"q": "Which of the following would be considered accoutrements of a painter?", "o": ["museums", "lenses", "brushes", "visitors"], "a": 2}, {"q": "Which of the following is most likely to be among Africa's fauna?", "o": ["an oasis", "a rhinoceros", "a palm tree", "a violet"], "a": 1}, {"q": "Someone with a propensity for fighting has", "o": ["a largely peaceful personality.", "an ability to win most fights.", "a belief that fighting is wrong", "a tendency to get into fights."], "a": 3}, {"q": "A gymnast with only a modicum of grace is likely to give what type of performance?", "o": ["a clumsy one", "a stellar one", "an agile one", "an expert one"], "a": 0}, {"q": "Drew could only feel aggrieved when the scholarship committee treated him so", "o": ["kindly.", "generously.", "enthusiastically.", "unfairly."], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

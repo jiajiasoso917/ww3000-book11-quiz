@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 17 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 17 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L17 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L17";
+const LESSON_NUM = 17;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Josef Stalin, premier of the Soviet Union from 1941 until 1953, was a powerful autocrat who dealt harshly with anyone who opposed him.", "o": ["politician", "mockery", "lunatic", "tyrant"], "a": 3}, {"q": "Find a SYNONYM for each bold word. One caustic comment from Enrique was enough to make his sensitive siblings cry.", "o": ["challenging", "sarcastic", "silly", "inappropriate"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Shannon admired her brother's felicitous manner in everything from casual cookouts to formal business meetings.", "o": ["appropriate", "awkward", "competent", "knowledgeable"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Wilson was stunned to learn that Beth was so mercenary that she expected to be paid for her summer internship at the women's shelter.", "o": ["poor", "optimistic", "naive", "greedy"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Eliza knew she could survive the layoff, since she had been raised by a parsimonious father who showed her how to stretch every dollar.", "o": ["indulgent", "frugal", "patient", "clever"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Mobutu Sese Seko ruled Zaire as an autocracy from 1965 until 1997.", "o": ["dictatorship", "triumvirate", "democracy", "monarchy"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Russ's illness had debilitated him so badly that he had to rest every few minutes.", "o": ["empowered", "embarrassed", "trapped", "prepared"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Andrea believed that, more than money or status, the most important thing was to lead a felicitous life.", "o": ["pleasant", "diligent", "unfortunate", "carefree"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Soldiering has always been a career, but rather than being paid to be loyal and ready, as in modern armies, mercenaries used to fight for whichever side was prepared to pay.", "o": ["peasants", "knights", "officers", "volunteers"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Being the granddaughter of a Wild West train robber gave Annie a notoriety that she would have happily done without.", "o": ["power", "popularity", "anonymity", "reputation"], "a": 2}, {"q": "Which of the following is most likely to be caustic?", "o": ["oil", "butter", "aloe", "bleach"], "a": 3}, {"q": "Which of the following people most needs to be forthright?", "o": ["a doctor", "a salesperson", "a librarian", "an entertainer"], "a": 0}, {"q": "Someone who is impecunious is most likely to lack what?", "o": ["talent", "manners", "money", "friends"], "a": 2}, {"q": "Which of the following is least associated with having a jaundiced attitude?", "o": ["jealousy", "even-handedness", "hostility", "resentment"], "a": 1}, {"q": "Karen had incurred thousands of dollars in credit card debt through foolishness, which she now intended to pay off through parsimony. What is Karen's lifestyle most likely to be?", "o": ["joyless", "whimsical", "opulent", "penurious"], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

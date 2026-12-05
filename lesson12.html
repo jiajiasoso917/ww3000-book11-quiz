@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 12 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 12 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L12 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L12";
+const LESSON_NUM = 12;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Organizers were surprised at the amity with which former rivals worked when trying to achieve a common goal.", "o": ["difficulty", "hostility", "friendship", "friction"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Emperor Commodus of Rome sought to exalt himself by giving himself twelve titles, then renaming the months of the year with those titles.", "o": ["glorify", "humiliate", "immortalize", "publicize"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Though she was a millionaire many times over, Mitzi clung to her penurious ways.", "o": ["decadent", "careless", "evil", "stingy"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Though the professional world knew her as Melissa Banks, Esq., she would never stop responding to the old family sobriquet \"Mimi\" when she was at home.", "o": ["nickname", "joke", "slogan", "cheer"], "a": 0}, {"q": "Find a SYNONYM for each bold word. While his father found the bucolic cabin restful, Adnan only considered it dull.", "o": ["cozy", "pastoral", "tiny", "remote"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Jenna grew weary of Beth's constant animadversions and wished she would focus her energy on constructive comments.", "o": ["compliments", "criticisms", "gossip", "whining"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Javin's ambition was to someday join the exalted ranks of the Nobel laureates.", "o": ["public", "secret", "lofty", "lowly"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Marcia looked forward to graduating and getting a job, and the end of her penurious life as a college student.", "o": ["modest", "opulent", "frivolous", "innocent"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Although they had not seen each other in almost five years, the amity between the cousins was as if they had never parted.", "o": ["hostility", "resemblance", "familiarity", "alienation"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Jacob's friends would not let him forget his craven reaction to seeing the mouse run across the kitchen floor.", "o": ["animated", "brave", "comical", "stunned"], "a": 1}, {"q": "When one person is another's antithesis, those people are each other's", "o": ["neighbors.", "family.", "friends.", "opposites."], "a": 3}, {"q": "Someone who is craven would be most likely to", "o": ["bake a cake.", "slay a dragon.", "hide from danger.", "build a tree house."], "a": 2}, {"q": "To impugn one's honesty is to", "o": ["call it into question.", "confirm it.", "make note of it.", "test it."], "a": 0}, {"q": "An introspective person is likely to be aware of his or her", "o": ["surroundings.", "feelings.", "enemies.", "belongings."], "a": 1}, {"q": "Throes are most likely to come from which of the following?", "o": ["pitchers", "surprises", "struggles", "windfalls"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

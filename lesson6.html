@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 6 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 6 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L6 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L6";
+const LESSON_NUM = 6;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The father assuaged his baby's teething pain with some numbing drops.", "o": ["understood", "noticed", "angered", "relieved"], "a": 3}, {"q": "Find a SYNONYM for each bold word. The party's convivial atmosphere put Jacob right at ease.", "o": ["uncomfortable", "carnival", "sociable", "secretive"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Jessie had her eclectic music collection to thank for landing her the DJ job.", "o": ["large", "specific", "varied", "ethnic"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Charities rely on munificent contributions from private citizens as well as endowments from corporations.", "o": ["generous", "yearly", "steady", "public"], "a": 0}, {"q": "Find a SYNONYM for each bold word. His mother was known in the neighborhood for her perspicacity when advising on difficult matters.", "o": ["shrewdness", "bluntness", "understanding", "reassurance"], "a": 0}, {"q": "Find an ANTONYM for each bold word. There is something intrinsic to human biology that makes language possible for us, but not for chimpanzees.", "o": ["essential", "peripheral", "important", "valuable"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Julian's inveterate tardiness angered his boss.", "o": ["inconsiderate", "bold", "occasional", "repeated"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The plant's plentiful blooms were a propitious indication of Claire's potential as a gardener.", "o": ["ominous", "promising", "useless", "possible"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Ringing cell phones were anathema to the theater's patrons.", "o": ["forbidden", "accessories", "distasteful", "welcome"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The ointment assuaged the inflammation on Tim's skinned knee.", "o": ["increased", "disinfected", "soothed", "erased"], "a": 0}, {"q": "To expound upon one's value system is to", "o": ["refuse to talk about it.", "use it for an argument.", "explain it in detail.", "expose its flaws."], "a": 2}, {"q": "Which of the following is most likely to be described as nascent?", "o": ["an adult", "a mountain", "a seedling", "a ripe apple"], "a": 2}, {"q": "When George quoted an epigram of Oscar Wilde's, he repeated", "o": ["a speech.", "a lengthy poem.", "a biographic detail.", "a short saying."], "a": 3}, {"q": "Mr. Caddie's philistine attitude about the closing of the museum indicates that he is likely", "o": ["a museum supporter.", "interested in the arts.", "interested in the museum's fate.", "ignorant of artistic values."], "a": 3}, {"q": "The veterinarian calmed our fears with her perspicacious advice about the surgical procedure. The advice was", "o": ["confusing.", "late.", "clear-sighted.", "condescending."], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

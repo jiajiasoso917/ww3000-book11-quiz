@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Lesson 15 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Lesson 15 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L15 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L15";
+const LESSON_NUM = 15;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Pam enjoyed her office role as the arbiter of grammatical correctness.", "o": ["advocate", "expert", "judge", "guardian"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Less-experienced coworkers were intimidated by the coterie of the company's top salespeople.", "o": ["clique", "confidence", "success", "talent"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The graphic violence in the film made Elena queasy.", "o": ["understated", "terrible", "vivid", "implied"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Lars considered it an inimical act when David drove across the flowerbeds that lined the driveway.", "o": ["aggressive", "accidental", "clumsy", "hostile"], "a": 3}, {"q": "Find a SYNONYM for each bold word. With the inordinate demands work and school were putting on her time lately, Cassie was beginning to miss her friends.", "o": ["unpredictable", "constant", "excessive", "frequent"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Scientists believe there is a correlation between recent increases in average annual temperatures and the concomitant shrinkage of the polar icecaps.", "o": ["unrelated", "accompanying", "coincidental", "exaggerated"], "a": 0}, {"q": "Find an ANTONYM for each bold word. When it came time to vote on the proposal, Richard demurred, saying he preferred to wait until all the facts were in.", "o": ["acquiesced", "withdrew", "abstained", "disagreed"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Wearing a seat belt has been shown to drastically reduce the inimical effects of traffic accidents.", "o": ["harmful", "beneficial", "costly", "psychological"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Ally found Jim's intention to cheat on the midterm repugnant.", "o": ["harmless", "distasteful", "offensive", "agreeable"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Accustomed to eating in front of the television, Julie was afraid she would embarrass herself at a function as genteel as an afternoon tea.", "o": ["amusing", "pretentious", "stuffy", "vulgar"], "a": 3}, {"q": "To prepare for Jorge's surprise party, a conclave of friends and family", "o": ["spoke often.", "discussed it casually.", "met secretly.", "spread the news."], "a": 2}, {"q": "An enticing invitation is least likely to do which of the following?", "o": ["intrigue", "allure", "persuade", "repulse"], "a": 3}, {"q": "Someone with genteel manners is most likely to be described as", "o": ["polite.", "crass.", "arrogant.", "snobbish."], "a": 0}, {"q": "Which of the following best describes an oligarchy?", "o": ["a commune", "a democracy", "a business", "a government"], "a": 3}, {"q": "Derrick flaunted his perfect score, rather than sparing his classmates' egos by being less", "o": ["shy.", "conspicuous.", "cruel.", "rude."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

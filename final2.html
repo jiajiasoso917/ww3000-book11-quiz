@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Final Test 2 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Final Test 2 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F2 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Name That Hurricane</h2>
+    <p>A hurricane belongs to the <b>triumvirate</b> of storms that also includes tropical cyclones and typhoons. Hurricanes are known to exist only in the Atlantic Ocean, typhoons are found in the Pacific Ocean, and tropical cyclones are found in the Indian Ocean. A hurricane begins as a weak storm system that forms over warm, tropical waters. As the strength of the winds increases, the storm is first called a tropical depression, then a tropical storm, then a hurricane. It takes days for a full-force hurricane to develop from its <b>incipient</b> stage, if it develops at all. Unlike earthquakes or tornadoes, hurricanes give people in the path of the storm time to protect themselves.</p>
+    <p>The severe winds of a hurricane revolve around a central &ldquo;eye,&rdquo; a relatively <b>listless</b> area. Around this &ldquo;eye&rdquo; area, storm clouds move in a counter-clockwise motion as they cause the sea below to <b>undulate</b> wildly. The word hurricane is thought to be from the West Indian word meaning &ldquo;big wind.&rdquo; Others believe the <b>etymology</b> is related to the Indian word huracan (evil spirit) or from the Mayan word huraken (bad weather).</p>
+    <p>Beginning in 1873, the Army Signal Corps attempted to issue storm warnings, although there was no <b>viable</b> tracking system in the U.S. until 1890. The practice of naming hurricanes began to help identify storms and track them as they move across the ocean. Military weather forecasters began giving women&rsquo;s names to significant storms during World War II after George R. Stewart used a woman&rsquo;s name for a storm in his 1941 novel, Storm. Then in 1950, the World Meteorological Organization (WMO) agreed to an alphabetical system, using a code created by the military. The first Atlantic hurricane named according to this system was Able, in 1950. After careful consideration, officials soon realized the naming procedure would be less <b>utilitarian</b> if more than one powerful hurricane met the <b>criteria</b> in the same order in a season. So, in 1953 the organization adopted a rotating series of women&rsquo;s names. Names of <b>notorious</b> storms were retired.</p>
+    <p>The practice of exclusively using female names ended to <b>appease</b> groups that objected to these forces of destruction always being thought of as women. In 1978, male and female names were used to name storms in the eastern Pacific. A year later, an alternating male/female naming process was included in lists for the Atlantic and the Gulf of Mexico. The name lists include international names because hurricanes affect many nations and are tracked by the weather services of many countries. Twenty-one names are reserved each year and the names are recycled every six years. When a name is retired, the WMO chooses a new name to replace it. The letters Q, U, X, Y, and Z are not included because of the scarcity of names beginning with those letters.</p>
+    <p>Hurricanes are categorized according to the strength of their winds, using the Saffir-Simpson Hurricane Scale. A Category 1 storm has the lowest wind speeds, while a Category 5 hurricane has the most <b>frenetic</b>. The Tropical Prediction Center near Miami, Florida, keeps a constant watch on oceanic storm-breeding grounds. Hurricane season officially runs from the beginning of June to the end of November. Once a storm with counter-clockwise rotation and wind speeds of 39 miles per hour or greater is detected, the Center considers it a tropical storm and gives it a name from the list for the current year. If its winds reach sustained speeds of 74 miles per hour, it then becomes classified as a hurricane.</p>
+    <p>Hurricanes usually affect the areas of the North Atlantic, the Caribbean <b>archipelago</b>, the Gulf of Mexico, and the Eastern Pacific. Hurricane Andrew, which hit the U.S. in 1992, produced an estimated $26 billion in damage and left 180,000 homeless in Florida. Prediction models now <b>portend</b> that, after Miami and New Orleans, New York City is the third most likely location for a hurricane catastrophe in a <b>metropolitan</b> area. If it happens, residents&rsquo; safety will depend on the information we now know about hurricanes.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F2";
+const LESSON_NUM = 112;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Final Test 2";
+const QUESTIONS = [{"q": "As used in the second paragraph, <b>etymology</b> is a SYNONYM for", "o": ["science.", "history.", "definition.", "pronunciation."], "a": 1}, {"q": "As used in the second paragraph, <b>undulate</b> is most closely related to", "o": ["waves.", "temperature.", "rotation.", "surface."], "a": 0}, {"q": "As used in the third paragraph, a SYNONYM for <b>viable</b> is", "o": ["popular.", "workable.", "acceptable.", "reliable."], "a": 1}, {"q": "To say a storm is <b>notorious</b> means that it is", "o": ["named for the cities it damaged.", "particularly powerful.", "common to all areas.", "remembered for the damage it caused."], "a": 3}, {"q": "As used in the fourth paragraph, <b>appease</b> most closely means", "o": ["taunt.", "pacify.", "honor.", "submit."], "a": 1}, {"q": "An ANTONYM for <b>frenetic</b>, as used in paragraph five, is", "o": ["calm.", "excited.", "happy.", "frenzied."], "a": 0}, {"q": "As used in the third paragraph, a SYNONYM for <b>utilitarian</b> is", "o": ["practical.", "useful.", "beautiful.", "confusing."], "a": 1}, {"q": "As used in the sixth paragraph, <b>portend</b> most nearly means", "o": ["indicate.", "guess.", "threaten.", "doubt."], "a": 0}, {"q": "The word <b>archipelago</b> refers to", "o": ["islands.", "regions.", "nations.", "continents."], "a": 0}, {"q": "Which of the following most applies to a city described as <b>metropolitan</b>?", "o": ["big", "crowded", "important", "imposing"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

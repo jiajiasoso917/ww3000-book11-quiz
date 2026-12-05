@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 11 - Final Test 1 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 11 &mdash; Final Test 1 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F1 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>What&rsquo;s in a Name?</h2>
+    <p>Who wrote your favorite book? Are you sure? There is a good chance that the real writer of your favorite book has a name you do not recognize. There are myriad reasons for writers to want to mask their identities, and when they opt to do so, the first thing they reach for is a pen name. Adopting a pen name, also called a pseudonym or a nom de plume, is a perfectly legal and widely accepted practice in publishing. Authors&rsquo; <b>duplicity</b> when they <b>purport</b> to be someone other than their true selves is considered minor. Pseudonyms are probably as old as the printed word. The reasons to <b>fabricate</b> one may be personal or professional, practical or utterly unfathomable. An <b>altruistic</b> author with a shocking true story to tell may choose a pseudonym in order to spare his or her family any embarrassment at being associated with the name.</p>
+    <p>One common reason authors have for using a pseudonym is that they fear they lack the professional credibility for their work to be taken seriously. By disguising the work&rsquo;s true source, the writers hope to <b>entice</b> a publisher to accept it on its own merit. In the early 1700s, a teenaged Ben Franklin, a printer&rsquo;s apprentice with practically no formal education, began submitting essays to his brother&rsquo;s newspaper under the name &ldquo;Silence Dogood.&rdquo; The popular features would never have been published had the editor known his own little brother was responsible for writing them. Historically, many women writers published under male names either because it was considered improper for ladies to write novels or because some people thought it inconceivable that they could. Some notable female writers who used pseudonyms to <b>transcend</b> gender <b>disparities</b> in publishing were George Eliot (Mary Ann Evans) and Currer, Ellis, and Acton Bell (Charlotte, Emily, and Anne Bront&euml;).</p>
+    <p>Another reason writers have assumed pen names is so that their success in one field or genre would not interfere with their credibility in another. The author of the children&rsquo;s fantasy classic Alice&rsquo;s Adventures in Wonderland wrote fiction under the name Lewis Carroll because as Charles Lutwidge Dodgson, he held <b>tenure</b> at England&rsquo;s Oxford University and published books on mathematics. Mystery master Agatha Christie wrote romantic novels as Mary Westmacott, so as not to disappoint fans who picked up a love story expecting a thriller.</p>
+    <p>Another issue of credibility that may be solved by a pen name is not in the writer&rsquo;s credentials but in the name itself. Writers often choose a name that reflects the subject matter of their story. That way, audiences will feel that the author has a <b>propensity</b> for writing particular subject matter. Writers who focus on historical fiction set in a particular locale may be more believable if their names support the idea that they should have particular knowledge about that place. For example, a writer of Westerns might feel the name Tex Masterson has more &ldquo;authenticity&rdquo; on the cover of a book than a name like Cyril Higginbotham.</p>
+    <p>The desire to protect their own privacy may also be responsible for some people&rsquo;s choosing pseudonyms. Authors who <b>espouse</b> controversial ideas or reveal family secrets may choose a pseudonym to avoid publicity or <b>antipathy</b> from the audience. While most writers dream of becoming famous, some wish to avoid the <b>thrall</b> of celebrity. Some practical business considerations may also make the use of a pen name necessary. Using a pen name may allow writers to continue working on other projects if a contract prohibits them from publishing under a certain name. For others, hiding their true identity is mandated by the terms of the publishing contract; some publishers require their authors to use a pen name.</p>
+    <p>Then there are those pen names that are well known to most people, but for which the reason for adoption remains a mystery. Classic American <b>raconteur</b> Mark Twain was born Samuel Clemens. He adopted the pseudonym as a young journalist in Nevada because it reminded him of his favorite times traveling on the Mississippi River by riverboat. The boat&rsquo;s leadsmen would periodically check distance between the bottom of the steamboat and the riverbed, and when the depth was the dangerously shallow twelve feet, he would sound the alert by shouting, &ldquo;By the mark, twain!&rdquo; It may be that Samuel Clemens needed an alter ego more than a pen name.</p>
+    <p>Our enjoyment of a work is often closely tied to what we believe to be the source of that work. Writers and publishers understand this. They try to manipulate our impressions accordingly. A book&rsquo;s writer may be as fictional as the book itself, but how much does that matter if you enjoy the read? Remember the adage, &ldquo;You can&rsquo;t judge a book by its cover&rdquo;? Perhaps we should add, &ldquo;You can&rsquo;t judge a book by its author.&rdquo;</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F1";
+const LESSON_NUM = 111;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Final Test 1";
+const QUESTIONS = [{"q": "As used in the second paragraph, to <b>entice</b> means to do what?", "o": ["placate", "extort", "persuade", "deceive"], "a": 2}, {"q": "As used in this passage, an ANTONYM for <b>espouse</b> is", "o": ["support.", "preserve.", "discuss.", "oppose."], "a": 3}, {"q": "As used in the fifth paragraph, a SYNONYM for <b>antipathy</b> is", "o": ["aversion.", "tolerance.", "stalking.", "invasion."], "a": 0}, {"q": "As used in the second paragraph, <b>disparities</b> is most closely related to", "o": ["prejudices.", "preferences.", "differences.", "aptitudes."], "a": 2}, {"q": "As used in this passage, <b>propensity</b> is most closely related to what type of tendency?", "o": ["natural", "practiced", "knowledgeable", "learned"], "a": 0}, {"q": "As used in the first paragraph, an ANTONYM for <b>fabricate</b> is", "o": ["invent.", "reveal.", "destroy.", "deny."], "a": 2}, {"q": "As used in the third paragraph, <b>tenure</b> is most closely related to", "o": ["position.", "prestige.", "power.", "pay."], "a": 0}, {"q": "Which is a SYNONYM for <b>altruistic</b>?", "o": ["greedy", "selfish", "selfless", "harmless"], "a": 2}, {"q": "Which of the following is NOT a SYNONYM for <b>transcend</b>?", "o": ["exceed", "fight", "surpass", "rise above"], "a": 1}, {"q": "As used in the first paragraph, <b>duplicity</b> refers to all of the following except", "o": ["deceit.", "publicity.", "secrecy.", "dishonesty."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>
